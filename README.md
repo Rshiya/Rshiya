@@ -4,7 +4,7 @@
 
 I build interactive websites under my freelance brand [ReddPixel](https://reddpixel.com). I work on both the 3D assets and the frontend, from modeling in Maya and Blender to deciding which parts of a scene a phone should render.
 
-[Portfolio](https://reddpixel.com) · [LinkedIn](https://www.linkedin.com/in/arash-mohammadi-26454b197/) · Open to frontend roles across Germany
+[All projects](https://github.com/Rshiya/Rshiya/blob/main/WORK.md) · [Portfolio](https://reddpixel.com) · [LinkedIn](https://www.linkedin.com/in/arash-mohammadi-26454b197/) · Open to frontend roles across Germany
 
 ## Client work
 
