@@ -1,36 +1,42 @@
 # Project index
 
-[Selected work](https://github.com/Rshiya) · [Portfolio](https://reddpixel.com) · [LinkedIn](https://www.linkedin.com/in/arash-mohammadi-26454b197/)
+[Arash Mohammadi](https://github.com/Rshiya) · [ReddPixel](https://reddpixel.com/) · [LinkedIn](https://www.linkedin.com/in/arash-mohammadi-26454b197/)
 
-This index groups related repositories across my three GitHub accounts. The first link in each row is where I suggest starting a code review. Other versions keep their own branches and commit history.
+I use [R3dPixelStudio](https://github.com/R3dPixelStudio) and [rshiyamdg-baw](https://github.com/rshiyamdg-baw) for development and deployments. The code links below open my copies on Rshiya. Each upstream link leads to the original repository and its history.
 
 ## Client websites
 
-| Start here | Related versions |
-| --- | --- |
-| [BarghClick](https://github.com/R3dPixelStudio/barghclick) · interactive lighting and a TV gallery | [barghclick](https://github.com/rshiyamdg-baw/barghclick) · [barghclicki](https://github.com/rshiyamdg-baw/barghclicki) · [barghclick-final](https://github.com/rshiyamdg-baw/barghclick-final) · [barghclick-last](https://github.com/rshiyamdg-baw/barghclick-last) |
-| [Architecture portfolio](https://github.com/Rshiya/itsaboutasal) · animated books and a mobile filmstrip · [Live site](https://r3dpixelstudio.github.io/itsaboutasal/) | [Studio source](https://github.com/R3dPixelStudio/itsaboutasal) · [Earlier version](https://github.com/Rshiya/asal-webfolio) |
+| Live site | What to try | Code | Upstream |
+| --- | --- | --- | --- |
+| [BarghClick](https://barghclick.ir/) | Switch the room lights independently, then open the project gallery on the TV. | [barghclicki](https://github.com/Rshiya/barghclicki) | [Original](https://github.com/rshiyamdg-baw/barghclicki) |
+| [Architecture portfolio](https://r3dpixelstudio.github.io/itsaboutasal/) | Turn pages in a 3D book on desktop or swipe through photographs on mobile. | [Bookshelf](https://github.com/Rshiya/itsaboutasal) | [Studio](https://github.com/R3dPixelStudio/itsaboutasal) |
 
-## 3D and interaction studies
+## Concepts, demos and personal work
 
-| Start here | Related versions |
-| --- | --- |
-| [ReddPixel](https://github.com/Rshiya/reddpixel) · hardware-aware canvas settings | [Studio upstream](https://github.com/R3dPixelStudio/reddpixel) · [TypeScript version](https://github.com/rshiyamdg-baw/reddpixel) · [JavaScript motion study](https://github.com/rshiyamdg-baw/redpixel) |
-| [Particle portfolio](https://github.com/R3dPixelStudio/vfx_artist_portfolio) · bilingual concept for a fictional VFX artist | [Fork](https://github.com/rshiyamdg-baw/vfx_artist_portfolio) |
-| [Interactive résumé](https://github.com/R3dPixelStudio/amirrezababaie) · canvas and printable document | |
-| [Barghino](https://github.com/R3dPixelStudio/barghino) · electrical systems visualization | |
+| Live project | Focus | Code | Upstream |
+| --- | --- | --- | --- |
+| [VFX artist portfolio](https://vfx-artist-portfolio.pages.dev/) | English and Persian layouts, particle rendering and a gallery for a fictional artist. | [VFX](https://github.com/Rshiya/vfx_artist_portfolio) | [Studio](https://github.com/R3dPixelStudio/vfx_artist_portfolio) · [Earlier fork](https://github.com/rshiyamdg-baw/vfx_artist_portfolio) |
+| [AlphaTradeZone](https://alphatradezonedemo.netlify.app/) | Client proposal demo for a market signal dashboard. | [Dashboard](https://github.com/Rshiya/alphaTradeZone) | [Studio](https://github.com/R3dPixelStudio/alphaTradeZone) |
+| [ReddPixel](https://reddpixel.com/) | My freelance portfolio with device-specific WebGL settings. | [Studio snapshot](https://github.com/Rshiya/reddpixel/tree/studio-main) | [Studio](https://github.com/R3dPixelStudio/reddpixel) |
+| [Abi Mobile](https://abi-mobile-demo.reminiscent-comte.workers.dev/) | Persian storefront demo with product browsing, cart and checkout. | [Storefront](https://github.com/Rshiya/abi-mobile-demo) | [Studio](https://github.com/R3dPixelStudio/abi-mobile-demo) |
 
-## Interfaces and demos
+## More interfaces and experiments
 
-- [Abi Mobile](https://github.com/R3dPixelStudio/abi-mobile-demo) — Persian storefront presentation demo.
-- [Perfume catalog](https://github.com/R3dPixelStudio/namdaar-perfume) — product discovery and wholesale inquiries.
-- [AlphaTradeZone demo](https://github.com/Rshiya/alphaTradeZone) — dashboard interface. [Studio upstream](https://github.com/R3dPixelStudio/alphaTradeZone) · [Related implementation](https://github.com/R3dPixelStudio/atz) · [Landing page](https://github.com/Rshiya/atz-land)
+- [Perfume catalogue](https://github.com/Rshiya/namdaar-perfume) · Product discovery and wholesale enquiries · [Studio](https://github.com/R3dPixelStudio/namdaar-perfume)
+- [Interactive résumé](https://github.com/Rshiya/amirrezababaie) · Canvas interface and printable document · [Studio](https://github.com/R3dPixelStudio/amirrezababaie)
+- [Barghino](https://github.com/Rshiya/barghino) · Electrical systems visualization · [Studio](https://github.com/R3dPixelStudio/barghino)
+- [Instagram Post Master](https://github.com/Rshiya/instagram-post-master) · TypeScript workspace for post analytics
+- [Stream OS for Music](https://github.com/Rshiya/stream-OS-for-music) · React dashboard prototype with overlays and simulated MIDI and chat inputs
+- [KhaliliGroup](https://github.com/Rshiya/KhaliliGroup) · Starter project
 
-## Other references
+## Earlier implementations
 
-| Repository | Original studio link |
-| --- | --- |
-| [KhaliliGroup](https://github.com/Rshiya/KhaliliGroup) · starter | [R3dPixelStudio/KhaliliGroup](https://github.com/R3dPixelStudio/KhaliliGroup) |
-| [redd-final](https://github.com/Rshiya/redd-final) · scaffold | [R3dPixelStudio/redd-final](https://github.com/R3dPixelStudio/redd-final) |
+These versions document the evolution of the projects above.
 
-Third-party forks kept for reference, outside my original portfolio work — [KlipTok translations](https://github.com/Rshiya/KlipTok.Translations) · [n8n](https://github.com/Rshiya/n8n) ([original fork link](https://github.com/rshiyamdg-baw/n8n))
+- **BarghClick** · [Studio version](https://github.com/Rshiya/barghclick-studio) ([source](https://github.com/R3dPixelStudio/barghclick)) and development snapshots [barghclick](https://github.com/rshiyamdg-baw/barghclick) · [barghclick-final](https://github.com/rshiyamdg-baw/barghclick-final) · [barghclick-last](https://github.com/rshiyamdg-baw/barghclick-last)
+- **ReddPixel** · [Portfolio fork](https://github.com/Rshiya/reddpixel) · [TypeScript version](https://github.com/Rshiya/reddpixel-typescript) ([source](https://github.com/rshiyamdg-baw/reddpixel)) · [JavaScript motion study](https://github.com/Rshiya/redpixel) ([source](https://github.com/rshiyamdg-baw/redpixel))
+- **AlphaTradeZone** · [Alternate implementation](https://github.com/Rshiya/atz) ([source](https://github.com/R3dPixelStudio/atz))
+
+## Third-party forks
+
+I keep [KlipTok translations](https://github.com/Rshiya/KlipTok.Translations) and [n8n](https://github.com/Rshiya/n8n) for reference.
