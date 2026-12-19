@@ -11,8 +11,8 @@ I build interactive websites under my freelance brand [ReddPixel](https://reddpi
 **[BarghClick — an interactive house](https://github.com/R3dPixelStudio/barghclick)**  
 How do you show an electrical contractor’s work online? Visitors switch lights independently in photographed rooms and browse completed installations on a TV inside the scene. The site combines Next.js, TypeScript and React Three Fiber with a Persian-first interface.
 
-**[Architecture portfolio](https://github.com/Rshiya/asal-webfolio)**  
-Scrolling moves the camera through a drawing sequence and the architect’s work. [See how the scene is composed](https://github.com/Rshiya/asal-webfolio/blob/main/src/utils/Home.jsx), including the separate mobile rendering path.
+**[Architecture portfolio](https://r3dpixelstudio.github.io/itsaboutasal/)**  
+Open a 3D book on desktop or explore a filmstrip on mobile. I built both views with React and used React Three Fiber for the animated bookshelf. [Source code](https://github.com/Rshiya/itsaboutasal) · [Scene setup](https://github.com/Rshiya/itsaboutasal/blob/main/src/utils/Home.jsx)
 
 ## Engineering notes
 
