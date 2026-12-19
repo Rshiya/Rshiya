@@ -11,6 +11,13 @@ I use [R3dPixelStudio](https://github.com/R3dPixelStudio) and [rshiyamdg-baw](ht
 | [BarghClick](https://barghclick.ir/) | Switch the room lights independently, then open the project gallery on the TV. | [barghclicki](https://github.com/Rshiya/barghclicki) | [Original](https://github.com/rshiyamdg-baw/barghclicki) |
 | [Architecture portfolio](https://r3dpixelstudio.github.io/itsaboutasal/) | Turn pages in a 3D book on desktop or swipe through photographs on mobile. | [Bookshelf](https://github.com/Rshiya/itsaboutasal) | [Studio](https://github.com/R3dPixelStudio/itsaboutasal) |
 
+## Cinema hobby projects
+
+Two independent fan concepts. [Source code and build notes](https://github.com/Rshiya/cinema-interactions) are public. The media files are excluded.
+
+- [The Odyssey · The Crossing](https://github.com/Rshiya/cinema-interactions/blob/main/odyssey-app.jsx) — Scroll through a sea voyage and explore a soundtrack through a virtual record player.
+- [VisionQuest · Resonance](https://github.com/Rshiya/cinema-interactions/blob/main/vision-app.jsx) — An interactive title sequence with pointer-driven sparks, a memory archive and synthesized audio.
+
 ## Concepts, demos and personal work
 
 | Live project | Focus | Code | Upstream |
