@@ -33,4 +33,4 @@ This index groups related repositories across my three GitHub accounts. The firs
 | [KhaliliGroup](https://github.com/Rshiya/KhaliliGroup) · starter | [R3dPixelStudio/KhaliliGroup](https://github.com/R3dPixelStudio/KhaliliGroup) |
 | [redd-final](https://github.com/Rshiya/redd-final) · scaffold | [R3dPixelStudio/redd-final](https://github.com/R3dPixelStudio/redd-final) |
 
-Third-party forks kept for reference, outside my original portfolio work — [KlipTok translations](https://github.com/Rshiya/KlipTok.Translations) · [n8n](https://github.com/rshiyamdg-baw/n8n)
+Third-party forks kept for reference, outside my original portfolio work — [KlipTok translations](https://github.com/Rshiya/KlipTok.Translations) · [n8n](https://github.com/Rshiya/n8n) ([original fork link](https://github.com/rshiyamdg-baw/n8n))
