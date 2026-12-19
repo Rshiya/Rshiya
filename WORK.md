@@ -9,7 +9,7 @@ This index groups related repositories across my three GitHub accounts. The firs
 | Start here | Related versions |
 | --- | --- |
 | [BarghClick](https://github.com/R3dPixelStudio/barghclick) · interactive lighting and a TV gallery | [barghclick](https://github.com/rshiyamdg-baw/barghclick) · [barghclicki](https://github.com/rshiyamdg-baw/barghclicki) · [barghclick-final](https://github.com/rshiyamdg-baw/barghclick-final) · [barghclick-last](https://github.com/rshiyamdg-baw/barghclick-last) |
-| [Architecture portfolio](https://github.com/Rshiya/asal-webfolio) · scroll, SVG drawing and camera movement | [Pages version](https://github.com/R3dPixelStudio/itsaboutasal) |
+| [Architecture portfolio](https://github.com/Rshiya/itsaboutasal) · animated books and a mobile filmstrip · [Live site](https://r3dpixelstudio.github.io/itsaboutasal/) | [Studio source](https://github.com/R3dPixelStudio/itsaboutasal) · [Earlier version](https://github.com/Rshiya/asal-webfolio) |
 
 ## 3D and interaction studies
 
